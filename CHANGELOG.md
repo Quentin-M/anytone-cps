@@ -1,7 +1,7 @@
 # Changelog
 
 Changes of the `mabalew/anytone-cps` fork since `0.0.1` (alpha 9, 2026-02-02). Entries say what was
-verified and how; the long description of the July work is in [readme.md](readme.md).
+verified and how.
 
 **Version numbers.** A new feature visible to the user raises the minor number and resets the patch
 number; every fix raises the patch number. Documentation, tests and developer tools do not change

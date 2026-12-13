@@ -37,3 +37,8 @@ endif()
 
 # DEBUG cmake -B build; cmake --build build;
 # RELEASE cmake -B build; cmake --build build --config Release;
+
+option(ANYTONE_BUILD_CLI "Build the headless anytone-cli tool" OFF)
+if(ANYTONE_BUILD_CLI)
+  add_subdirectory(cli)
+endif()

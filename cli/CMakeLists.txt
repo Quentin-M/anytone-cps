@@ -1,0 +1,11 @@
+# cmake -B build -DANYTONE_BUILD_CLI=ON && cmake --build build --target anytone-cli
+find_package(Qt6 REQUIRED COMPONENTS Core SerialPort)
+qt_add_executable(anytone-cli anytone_cli.cpp
+    ${CMAKE_SOURCE_DIR}/desktop/src/device.cpp
+    ${CMAKE_SOURCE_DIR}/desktop/src/csv.cpp
+    ${CMAKE_SOURCE_DIR}/desktop/include/device.h
+    ${CMAKE_SOURCE_DIR}/desktop/include/csv.h
+)
+set_target_properties(anytone-cli PROPERTIES CXX_STANDARD 20 AUTOMOC ON)
+target_include_directories(anytone-cli PRIVATE ${CMAKE_SOURCE_DIR}/desktop/include)
+target_link_libraries(anytone-cli PRIVATE Qt6::Core Qt6::SerialPort anytone-lib)
